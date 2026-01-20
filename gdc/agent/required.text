@@ -1,0 +1,27 @@
+parallel_agent/
+│
+├── main.py                  # Entry point (runs agents in parallel)
+│
+├── agents/
+│   ├── __init__.py
+│   ├── base_agent.py         # Base agent class
+│   ├── research_agent.py     # Agent 1
+│   ├── coding_agent.py       # Agent 2
+│   ├── analysis_agent.py     # Agent 3
+│
+├── orchestrator/
+│   ├── __init__.py
+│   └── agent_manager.py      # Controls parallel execution
+│
+├── tools/
+│   ├── __init__.py
+│   └── llm.py                # LLM calls / API wrapper
+│
+├── config/
+│   └── settings.py           # API keys, model configs
+│
+├── logs/
+│   └── agent.log
+│
+├── requirements.txt
+└── README.md
